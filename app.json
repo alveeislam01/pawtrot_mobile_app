@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Pawtrot",
+    "slug": "pawtrot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#10358E"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pawtrot.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#10358E"
+      },
+      "package": "com.pawtrot.app"
+    },
+    "scheme": "pawtrot"
+  }
+}
+
